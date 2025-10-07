@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+body.tela-cadastro {
+    background-image: url("fotos/fundo.jpg"); 
+    background-size: 100%;
+    background-repeat: repeat;
+    background-position: 70% center;
+}
+
+
+body.tela-login {
+    background-image: url("fotos/fundoH.jpg"); 
+   background-size: 100%;
+    background-repeat: repeat;
+    background-position: 70% center;
+}
+
+
+body.tela-area {
+    background-image: url("fotos/fundoo.jpeg"); 
+    background-size: 100%;
+    background-repeat: repeat;
+    background-position: 70% center;
+}
+
+
+form {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #E53935;
+    width: 300px;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #E53935;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #c62828;
+}
